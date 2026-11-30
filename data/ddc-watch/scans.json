@@ -290428,5 +290428,140 @@
     "contentHash": "0x9c4dbebfc51ff85bf30e219d0f88d5b5e4e024aeda34915ff1d77aab9efbc051",
     "recordId": "DDC-WATCH-MICRON-10Q-2026Q3-20261129-000831",
     "error": null
+  },
+  {
+    "scanId": "SCAN-1796025696199-UN-GLOBAL-DIGITAL-COMPACT",
+    "sourceId": "UN-GLOBAL-DIGITAL-COMPACT",
+    "observedAt": "2026-11-30T08:01:35.848Z",
+    "result": "unchanged",
+    "contentHash": "0x82dd89accc0ce8737a4cf649a278c1f273b2d0cfa474c6e62ba682531ac43be3",
+    "recordId": "DDC-WATCH-UN-GLOBAL-DIGITAL-COMPACT-20261119-000743",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025696355-APPLE-10Q-2026Q2",
+    "sourceId": "APPLE-10Q-2026Q2",
+    "observedAt": "2026-11-30T08:01:36.199Z",
+    "result": "changed",
+    "contentHash": "0xd80311be4abd046f308d5bdc57c2ecff7dda20fcc87986a91ee86cf74de21a45",
+    "recordId": "DDC-WATCH-APPLE-10Q-2026Q2-20261130-000832",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025696567-NEXTJS-RELEASES",
+    "sourceId": "NEXTJS-RELEASES",
+    "observedAt": "2026-11-30T08:01:36.355Z",
+    "result": "unchanged",
+    "contentHash": "0x486f67c348e32369413c7bc0f4c83c4c1aabd5e7ffd8d428a719eff4fab2ff15",
+    "recordId": "DDC-WATCH-NEXTJS-RELEASES-20261110-000652",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025696954-OPENAI-MODEL-SPEC-2025-10-27",
+    "sourceId": "OPENAI-MODEL-SPEC-2025-10-27",
+    "observedAt": "2026-11-30T08:01:36.567Z",
+    "result": "unchanged",
+    "contentHash": "0x66a3679b4758ad39e1ebc86e44b5aebe3448daacc0fd34f5f5228d49b7f3d291",
+    "recordId": "DDC-WATCH-OPENAI-MODEL-SPEC-2025-10-27-20261112-000672",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697022-ANTHROPIC-RSP-3-4",
+    "sourceId": "ANTHROPIC-RSP-3-4",
+    "observedAt": "2026-11-30T08:01:36.954Z",
+    "result": "unchanged",
+    "contentHash": "0x6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d",
+    "recordId": "DDC-WATCH-ANTHROPIC-RSP-3-4-20260801-000006",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697133-CISA-KEV-CATALOG",
+    "sourceId": "CISA-KEV-CATALOG",
+    "observedAt": "2026-11-30T08:01:37.022Z",
+    "result": "unchanged",
+    "contentHash": "0x05be4bfcfd70004c57756f02231e308e4273cd0c0ae513695c91bf45de483b3d",
+    "recordId": "DDC-WATCH-CISA-KEV-CATALOG-20261127-000815",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697286-NODEJS-LATEST-RELEASE",
+    "sourceId": "NODEJS-LATEST-RELEASE",
+    "observedAt": "2026-11-30T08:01:37.133Z",
+    "result": "unchanged",
+    "contentHash": "0xb696bbaf59cec994dad2ae212357711915805e7999439be50f0cda632396bd83",
+    "recordId": "DDC-WATCH-NODEJS-LATEST-RELEASE-20261126-000806",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697392-KUBERNETES-LATEST-RELEASE",
+    "sourceId": "KUBERNETES-LATEST-RELEASE",
+    "observedAt": "2026-11-30T08:01:37.286Z",
+    "result": "unchanged",
+    "contentHash": "0x74bb6d13ed6541f651ba5b8d9aef3b564aa0ae25115c8cd7199c9edc0442f7b2",
+    "recordId": "DDC-WATCH-KUBERNETES-LATEST-RELEASE-20261125-000796",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697541-MICROSOFT-10Q-2026Q3",
+    "sourceId": "MICROSOFT-10Q-2026Q3",
+    "observedAt": "2026-11-30T08:01:37.392Z",
+    "result": "changed",
+    "contentHash": "0xbe186eee42cd30c3aca0da77712a9924f29ac61d28a4367835dd32ff4e6e0c3e",
+    "recordId": "DDC-WATCH-MICROSOFT-10Q-2026Q3-20261130-000833",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697631-NVIDIA-10Q-2027Q1",
+    "sourceId": "NVIDIA-10Q-2027Q1",
+    "observedAt": "2026-11-30T08:01:37.541Z",
+    "result": "changed",
+    "contentHash": "0x73e4c0e6952507787c468e4e79338e106969c5f40c09ac49a90c3d2bd8c472c2",
+    "recordId": "DDC-WATCH-NVIDIA-10Q-2027Q1-20261130-000834",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697686-AMD-10Q-2026Q1",
+    "sourceId": "AMD-10Q-2026Q1",
+    "observedAt": "2026-11-30T08:01:37.631Z",
+    "result": "changed",
+    "contentHash": "0xa254f55510d6ec10b9dda177b30b4e8827cd50fe8bb241d4f9a44e6e960ef982",
+    "recordId": "DDC-WATCH-AMD-10Q-2026Q1-20261130-000835",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697747-INTEL-10Q-2026Q1",
+    "sourceId": "INTEL-10Q-2026Q1",
+    "observedAt": "2026-11-30T08:01:37.686Z",
+    "result": "changed",
+    "contentHash": "0x1bac7e3cebff3b9d8442b13e3f9d62c716ed48d62bd88711d207c35c3ebb456e",
+    "recordId": "DDC-WATCH-INTEL-10Q-2026Q1-20261130-000836",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697831-AMAZON-10Q-2026Q1",
+    "sourceId": "AMAZON-10Q-2026Q1",
+    "observedAt": "2026-11-30T08:01:37.747Z",
+    "result": "changed",
+    "contentHash": "0xd395584f567a5878095e211c519ec4f35557e1b3294c96d34084cfc0b21157fa",
+    "recordId": "DDC-WATCH-AMAZON-10Q-2026Q1-20261130-000837",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697901-META-10Q-2026Q1",
+    "sourceId": "META-10Q-2026Q1",
+    "observedAt": "2026-11-30T08:01:37.831Z",
+    "result": "changed",
+    "contentHash": "0x7f6d7cf3e4d5e44af26fa08d51184ce3b3229562ba2dedc4ccdeb9f362624978",
+    "recordId": "DDC-WATCH-META-10Q-2026Q1-20261130-000838",
+    "error": null
+  },
+  {
+    "scanId": "SCAN-1796025697956-MICRON-10Q-2026Q3",
+    "sourceId": "MICRON-10Q-2026Q3",
+    "observedAt": "2026-11-30T08:01:37.901Z",
+    "result": "changed",
+    "contentHash": "0xa6485573d38d397175f7835fd4d76203dae2e9cd6cc6002b95843e1e9a7d0300",
+    "recordId": "DDC-WATCH-MICRON-10Q-2026Q3-20261130-000839",
+    "error": null
   }
 ]
