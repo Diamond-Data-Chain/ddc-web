@@ -51834,5 +51834,65 @@
     "publicTokenId": "DDT-2026-12-FIN-00024",
     "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
     "registeredAt": "2026-12-03T08:01:45.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-UN-GLOBAL-DIGITAL-COMPACT-20261203-000866",
+    "sourceId": "UN-GLOBAL-DIGITAL-COMPACT",
+    "category": "Regulation",
+    "sourceName": "United Nations",
+    "sourceDomain": "un.org",
+    "documentTitle": "Global Digital Compact",
+    "requestedUrl": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "finalUrl": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "publicUrl": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "observedAt": "2026-12-03T10:46:13.235Z",
+    "contentLength": 143177,
+    "contentType": "text/html; charset=utf-8",
+    "contentHash": "0x8c3541c9f44f713df4c89aedf4a97392da73105dd3b5a5618723ccd8242974ef",
+    "previousContentHash": "0x82dd89accc0ce8737a4cf649a278c1f273b2d0cfa474c6e62ba682531ac43be3",
+    "previousRecordId": "DDC-WATCH-UN-GLOBAL-DIGITAL-COMPACT-20261119-000743",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-UN-GLOBAL-DIGITAL-COMPACT-20261203-000866.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "UN-GLOBAL-DIGITAL-COMPACT",
+      "observedAt": "2026-12-03T10:46:13.235Z",
+      "finalUrl": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+      "contentHash": "0x8c3541c9f44f713df4c89aedf4a97392da73105dd3b5a5618723ccd8242974ef",
+      "previousContentHash": "0x82dd89accc0ce8737a4cf649a278c1f273b2d0cfa474c6e62ba682531ac43be3",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.un.org"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0x8c3541c9f44f713df4c89aedf4a97392da73105dd3b5a5618723ccd8242974ef"
+        }
+      ]
+    },
+    "verificationReportHash": "0x7a75ee19ef0fde751d42f394651240306f87b675e80c9cb32d37b6719fef4a28",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00000814",
+    "recorderTransactionHash": "0xa938c10be5d3df3c6869f39d1e41b57350ed4e8eba81b56a1e433f394b0a4d28",
+    "recorderBlockNumber": 137176336,
+    "onChainRecordNumber": 814,
+    "publicTokenId": "DDT-2026-12-REG-00001",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2026-12-03T10:46:18.000Z"
   }
 ]
