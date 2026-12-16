@@ -58974,5 +58974,125 @@
     "publicTokenId": "DDT-2026-12-FIN-00128",
     "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
     "registeredAt": "2026-12-16T03:59:37.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-CISA-KEV-CATALOG-20261216-000985",
+    "sourceId": "CISA-KEV-CATALOG",
+    "category": "Security",
+    "sourceName": "Cybersecurity and Infrastructure Security Agency",
+    "sourceDomain": "cisa.gov",
+    "documentTitle": "CISA Known Exploited Vulnerabilities Catalog",
+    "requestedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "finalUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "publicUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-16T19:12:06.705Z",
+    "contentLength": 1978923,
+    "contentType": "application/json",
+    "contentHash": "0xbcc77dad5856f437eb877005a84f8a4412339c7b265383483ed02fb35c049ea4",
+    "previousContentHash": "0xfcc812c1421b90122420d51b05cb6229d1a87cd6f4ca3123b594a1816a66deb0",
+    "previousRecordId": "DDC-WATCH-CISA-KEV-CATALOG-20261216-000977",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-CISA-KEV-CATALOG-20261216-000985.bin",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "CISA-KEV-CATALOG",
+      "observedAt": "2026-12-16T19:12:06.705Z",
+      "finalUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "contentHash": "0xbcc77dad5856f437eb877005a84f8a4412339c7b265383483ed02fb35c049ea4",
+      "previousContentHash": "0xfcc812c1421b90122420d51b05cb6229d1a87cd6f4ca3123b594a1816a66deb0",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.cisa.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0xbcc77dad5856f437eb877005a84f8a4412339c7b265383483ed02fb35c049ea4"
+        }
+      ]
+    },
+    "verificationReportHash": "0xf0e934d4ab9246a1593115d6083dc38e1e4701da51b8819ea8c78eef0f274d30",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00000933",
+    "recorderTransactionHash": "0xc337f1c87c300a47ab59d704bfba87ef47331b0bd947519b34e6eba7a9db905b",
+    "recorderBlockNumber": 139735138,
+    "onChainRecordNumber": 933,
+    "publicTokenId": "DDT-2026-12-SEC-00009",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2026-12-16T19:12:11.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-KUBERNETES-LATEST-RELEASE-20261216-000986",
+    "sourceId": "KUBERNETES-LATEST-RELEASE",
+    "category": "Software",
+    "sourceName": "Kubernetes",
+    "sourceDomain": "api.github.com",
+    "documentTitle": "Latest stable Kubernetes release",
+    "requestedUrl": "https://api.github.com/repos/kubernetes/kubernetes/releases/latest",
+    "finalUrl": "https://api.github.com/repos/kubernetes/kubernetes/releases/latest",
+    "publicUrl": "https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0",
+    "observedAt": "2026-12-16T19:12:06.976Z",
+    "contentLength": 689,
+    "contentType": "application/json",
+    "contentHash": "0xae8a389db2ac9d46c1325897230710f9d713cb37f41202d9e9c8cab5b4a314c1",
+    "previousContentHash": "0x3b8ba099064fe224dfa6c5d7020f2d6b4d6c4f532214375c1c283af00f625785",
+    "previousRecordId": "DDC-WATCH-KUBERNETES-LATEST-RELEASE-20261209-000912",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-KUBERNETES-LATEST-RELEASE-20261216-000986.json",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "KUBERNETES-LATEST-RELEASE",
+      "observedAt": "2026-12-16T19:12:06.976Z",
+      "finalUrl": "https://api.github.com/repos/kubernetes/kubernetes/releases/latest",
+      "contentHash": "0xae8a389db2ac9d46c1325897230710f9d713cb37f41202d9e9c8cab5b4a314c1",
+      "previousContentHash": "0x3b8ba099064fe224dfa6c5d7020f2d6b4d6c4f532214375c1c283af00f625785",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: api.github.com"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0xae8a389db2ac9d46c1325897230710f9d713cb37f41202d9e9c8cab5b4a314c1"
+        }
+      ]
+    },
+    "verificationReportHash": "0x30d394160e6f66dd021e214878817263e11ebe85c0521913f93ed9d6500fbfb6",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00000934",
+    "recorderTransactionHash": "0x1f738133d6f40d10f1735965430b2a796df53b08872047047e16c4c38bbc21f9",
+    "recorderBlockNumber": 139735141,
+    "onChainRecordNumber": 934,
+    "publicTokenId": "DDT-2026-12-SWR-00006",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2026-12-16T19:12:13.000Z"
   }
 ]
