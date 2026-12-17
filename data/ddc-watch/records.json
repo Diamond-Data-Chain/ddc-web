@@ -59634,5 +59634,125 @@
     "publicTokenId": "DDT-2026-12-FIN-00136",
     "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
     "registeredAt": "2026-12-17T08:01:34.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-UN-GLOBAL-DIGITAL-COMPACT-20261217-000996",
+    "sourceId": "UN-GLOBAL-DIGITAL-COMPACT",
+    "category": "Regulation",
+    "sourceName": "United Nations",
+    "sourceDomain": "un.org",
+    "documentTitle": "Global Digital Compact",
+    "requestedUrl": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "finalUrl": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "publicUrl": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+    "observedAt": "2026-12-17T15:27:48.515Z",
+    "contentLength": 144021,
+    "contentType": "text/html; charset=utf-8",
+    "contentHash": "0x749a759f757af2369ecf85250d1b36fcb1f6fd1025d02b82609710c135d147d8",
+    "previousContentHash": "0x96ab7170b3140dc0544f6805fcae84b771cf8eb16778c3e13d8aa05463264545",
+    "previousRecordId": "DDC-WATCH-UN-GLOBAL-DIGITAL-COMPACT-20261216-000974",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-UN-GLOBAL-DIGITAL-COMPACT-20261217-000996.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "UN-GLOBAL-DIGITAL-COMPACT",
+      "observedAt": "2026-12-17T15:27:48.515Z",
+      "finalUrl": "https://www.un.org/pact-for-the-future/en/annex-i-global-digital-compact",
+      "contentHash": "0x749a759f757af2369ecf85250d1b36fcb1f6fd1025d02b82609710c135d147d8",
+      "previousContentHash": "0x96ab7170b3140dc0544f6805fcae84b771cf8eb16778c3e13d8aa05463264545",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.un.org"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0x749a759f757af2369ecf85250d1b36fcb1f6fd1025d02b82609710c135d147d8"
+        }
+      ]
+    },
+    "verificationReportHash": "0xa100f78257f3a5fbf08756afdb9e50a2c038fbd4cc4afc0cea01d0e722d751e4",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00000944",
+    "recorderTransactionHash": "0xe68a4011ed30c07e44e532686b526a52af9cf4d0a5b20368d150f3ed1a169444",
+    "recorderBlockNumber": 139897163,
+    "onChainRecordNumber": 944,
+    "publicTokenId": "DDT-2026-12-REG-00004",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2026-12-17T15:27:52.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-NEXTJS-RELEASES-20261217-000997",
+    "sourceId": "NEXTJS-RELEASES",
+    "category": "Software",
+    "sourceName": "Vercel / Next.js",
+    "sourceDomain": "api.github.com",
+    "documentTitle": "Latest stable Next.js release",
+    "requestedUrl": "https://api.github.com/repos/vercel/next.js/releases/latest",
+    "finalUrl": "https://api.github.com/repos/vercel/next.js/releases/latest",
+    "publicUrl": "https://github.com/vercel/next.js/releases/tag/v16.5.3",
+    "observedAt": "2026-12-17T15:27:48.789Z",
+    "contentLength": 881,
+    "contentType": "application/json",
+    "contentHash": "0xe62af9ba86d549fb4b8667b5599c5c5425c964533720b4b0a0d20b1cb1250c32",
+    "previousContentHash": "0x935db83468d95b769bf68ec3cebc81ad0e4547abe7e5c37035dafcea5829a592",
+    "previousRecordId": "DDC-WATCH-NEXTJS-RELEASES-20261216-000976",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-NEXTJS-RELEASES-20261217-000997.json",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "NEXTJS-RELEASES",
+      "observedAt": "2026-12-17T15:27:48.789Z",
+      "finalUrl": "https://api.github.com/repos/vercel/next.js/releases/latest",
+      "contentHash": "0xe62af9ba86d549fb4b8667b5599c5c5425c964533720b4b0a0d20b1cb1250c32",
+      "previousContentHash": "0x935db83468d95b769bf68ec3cebc81ad0e4547abe7e5c37035dafcea5829a592",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: api.github.com"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0xe62af9ba86d549fb4b8667b5599c5c5425c964533720b4b0a0d20b1cb1250c32"
+        }
+      ]
+    },
+    "verificationReportHash": "0x592c772d3326fab8a876ce68c9bef79efcbcc08971a873c6e45d35b96065498e",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00000945",
+    "recorderTransactionHash": "0xb6a9ece2a837fbf359a6a705308c0fa4b2e17fb4ec388e74f8386e0dcbc3f708",
+    "recorderBlockNumber": 139897165,
+    "onChainRecordNumber": 945,
+    "publicTokenId": "DDT-2026-12-SWR-00007",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2026-12-17T15:27:53.000Z"
   }
 ]
