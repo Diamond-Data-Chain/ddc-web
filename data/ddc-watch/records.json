@@ -67194,5 +67194,65 @@
     "publicTokenId": "DDT-2026-12-FIN-00248",
     "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
     "registeredAt": "2026-12-31T08:01:48.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-CISA-KEV-CATALOG-20261231-001122",
+    "sourceId": "CISA-KEV-CATALOG",
+    "category": "Security",
+    "sourceName": "Cybersecurity and Infrastructure Security Agency",
+    "sourceDomain": "cisa.gov",
+    "documentTitle": "CISA Known Exploited Vulnerabilities Catalog",
+    "requestedUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "finalUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "publicUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "observedAt": "2026-12-31T16:51:00.054Z",
+    "contentLength": 2039865,
+    "contentType": "application/json",
+    "contentHash": "0x72e617e8ea5725b23fed8b595dc6e09c35096fde342ba9e6321bc709e4db70ac",
+    "previousContentHash": "0x5366a7d791b71dcb12d9b89432ff4c618ac70158e6c0521bcdf8cdcc527aa6fe",
+    "previousRecordId": "DDC-WATCH-CISA-KEV-CATALOG-20261230-001112",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-CISA-KEV-CATALOG-20261231-001122.bin",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "CISA-KEV-CATALOG",
+      "observedAt": "2026-12-31T16:51:00.054Z",
+      "finalUrl": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "contentHash": "0x72e617e8ea5725b23fed8b595dc6e09c35096fde342ba9e6321bc709e4db70ac",
+      "previousContentHash": "0x5366a7d791b71dcb12d9b89432ff4c618ac70158e6c0521bcdf8cdcc527aa6fe",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.cisa.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0x72e617e8ea5725b23fed8b595dc6e09c35096fde342ba9e6321bc709e4db70ac"
+        }
+      ]
+    },
+    "verificationReportHash": "0x28dbc68d3044d48c8a87960d573f1aa3066d08eb16267219a8e08c99c57b8238",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001070",
+    "recorderTransactionHash": "0xfb2b4be4914a8c01c3ba54db3afdc7b03b179a2ce7bb2f254c716c18dda5da95",
+    "recorderBlockNumber": 142594595,
+    "onChainRecordNumber": 1070,
+    "publicTokenId": "DDT-2026-12-SEC-00019",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2026-12-31T16:51:04.000Z"
   }
 ]
