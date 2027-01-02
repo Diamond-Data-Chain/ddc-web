@@ -67854,5 +67854,485 @@
     "publicTokenId": "DDT-2027-01-FIN-00008",
     "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
     "registeredAt": "2027-01-01T08:01:48.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-APPLE-10Q-2026Q2-20270102-001133",
+    "sourceId": "APPLE-10Q-2026Q2",
+    "category": "Corporate",
+    "sourceName": "U.S. Securities and Exchange Commission",
+    "sourceDomain": "sec.gov",
+    "documentTitle": "Apple Inc. Form 10-Q — period ended March 28, 2026",
+    "requestedUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+    "publicUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+    "observedAt": "2027-01-02T08:01:24.309Z",
+    "contentLength": 999927,
+    "contentType": "text/html",
+    "contentHash": "0x7288715d863835b793964232f5ae6369a1a9319371c61bd44108e35e6231ffae",
+    "previousContentHash": "0xff88c6270418e1669d126148c76b6573483503f50947f90899963a148252cb66",
+    "previousRecordId": "DDC-WATCH-APPLE-10Q-2026Q2-20270101-001124",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-APPLE-10Q-2026Q2-20270102-001133.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "APPLE-10Q-2026Q2",
+      "observedAt": "2027-01-02T08:01:24.309Z",
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000013/aapl-20260328.htm",
+      "contentHash": "0x7288715d863835b793964232f5ae6369a1a9319371c61bd44108e35e6231ffae",
+      "previousContentHash": "0xff88c6270418e1669d126148c76b6573483503f50947f90899963a148252cb66",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.sec.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0x7288715d863835b793964232f5ae6369a1a9319371c61bd44108e35e6231ffae"
+        }
+      ]
+    },
+    "verificationReportHash": "0x9b5af6879d7a22f0911bb75b8ff4bf9fbb4c195aeeb54cfb0863c98caec3e174",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001081",
+    "recorderTransactionHash": "0x4b3cdcf551b7472ba03b3af9fac90d7d60f837fe3d07c5b9a6f0a3bc91db57ab",
+    "recorderBlockNumber": 142907864,
+    "onChainRecordNumber": 1081,
+    "publicTokenId": "DDT-2027-01-FIN-00009",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2027-01-02T08:01:28.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-MICROSOFT-10Q-2026Q3-20270102-001134",
+    "sourceId": "MICROSOFT-10Q-2026Q3",
+    "category": "Corporate",
+    "sourceName": "Microsoft Corporation / SEC",
+    "sourceDomain": "sec.gov",
+    "documentTitle": "Microsoft Form 10-Q — quarter ended March 31, 2026",
+    "requestedUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+    "publicUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+    "observedAt": "2027-01-02T08:01:25.857Z",
+    "contentLength": 7732065,
+    "contentType": "text/html",
+    "contentHash": "0xc143e9a2ee43a4fa28fafc59be6824ccb0edf0468e6bde9eb99b80971a0393ce",
+    "previousContentHash": "0x16d9c371560b094a664120677ccdddb70cf8bef73e055e19a3f06a71f91f4c19",
+    "previousRecordId": "DDC-WATCH-MICROSOFT-10Q-2026Q3-20270101-001126",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-MICROSOFT-10Q-2026Q3-20270102-001134.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "MICROSOFT-10Q-2026Q3",
+      "observedAt": "2027-01-02T08:01:25.857Z",
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/789019/000119312526191507/msft-20260331.htm",
+      "contentHash": "0xc143e9a2ee43a4fa28fafc59be6824ccb0edf0468e6bde9eb99b80971a0393ce",
+      "previousContentHash": "0x16d9c371560b094a664120677ccdddb70cf8bef73e055e19a3f06a71f91f4c19",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.sec.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0xc143e9a2ee43a4fa28fafc59be6824ccb0edf0468e6bde9eb99b80971a0393ce"
+        }
+      ]
+    },
+    "verificationReportHash": "0x03d98755227430ffb51ff3c0e1e82ab2c12e28ae48673df933fef4511ad2b11d",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001082",
+    "recorderTransactionHash": "0x14495ce710765c62b451beb010567b68dde0a0fbcae55e7cbb4c1a194b229c4c",
+    "recorderBlockNumber": 142907867,
+    "onChainRecordNumber": 1082,
+    "publicTokenId": "DDT-2027-01-FIN-00010",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2027-01-02T08:01:30.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-NVIDIA-10Q-2027Q1-20270102-001135",
+    "sourceId": "NVIDIA-10Q-2027Q1",
+    "category": "Corporate",
+    "sourceName": "NVIDIA Corporation / SEC",
+    "sourceDomain": "sec.gov",
+    "documentTitle": "NVIDIA Form 10-Q — quarter ended April 26, 2026",
+    "requestedUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+    "publicUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+    "observedAt": "2027-01-02T08:01:25.979Z",
+    "contentLength": 1167170,
+    "contentType": "text/html",
+    "contentHash": "0xf6ba4a9d645f9e0050ca71532538d090b40db37b2a1ea5faf10a8437c1df8385",
+    "previousContentHash": "0xf0d200667f64c7b4f5a9d426fa761a02156c9a06d6a55ca8cfeaf6fc89d74bd5",
+    "previousRecordId": "DDC-WATCH-NVIDIA-10Q-2027Q1-20270101-001127",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-NVIDIA-10Q-2027Q1-20270102-001135.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "NVIDIA-10Q-2027Q1",
+      "observedAt": "2027-01-02T08:01:25.979Z",
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm",
+      "contentHash": "0xf6ba4a9d645f9e0050ca71532538d090b40db37b2a1ea5faf10a8437c1df8385",
+      "previousContentHash": "0xf0d200667f64c7b4f5a9d426fa761a02156c9a06d6a55ca8cfeaf6fc89d74bd5",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.sec.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0xf6ba4a9d645f9e0050ca71532538d090b40db37b2a1ea5faf10a8437c1df8385"
+        }
+      ]
+    },
+    "verificationReportHash": "0xdbd4b9198b38af278db5ebf1b00133e5238c72f2c10a98d7bc5089aae69e5341",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001083",
+    "recorderTransactionHash": "0x7b9aefa9f50b79bc6dff6a5b5882457ef3dc6ef97467d77f8e47b4b4a6c3fd28",
+    "recorderBlockNumber": 142907870,
+    "onChainRecordNumber": 1083,
+    "publicTokenId": "DDT-2027-01-FIN-00011",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2027-01-02T08:01:31.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-AMD-10Q-2026Q1-20270102-001136",
+    "sourceId": "AMD-10Q-2026Q1",
+    "category": "Corporate",
+    "sourceName": "Advanced Micro Devices / SEC",
+    "sourceDomain": "sec.gov",
+    "documentTitle": "AMD Form 10-Q — quarter ended March 28, 2026",
+    "requestedUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm",
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm",
+    "publicUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm",
+    "observedAt": "2027-01-02T08:01:26.017Z",
+    "contentLength": 1142413,
+    "contentType": "text/html",
+    "contentHash": "0xf450465b2c02093b05625e609db5a26c08cdfe8e43686c53f736d22715455f9f",
+    "previousContentHash": "0x52be1691e8f31e00579d437c86ab1f1831e7d76d43e146215449a8c44ddd7b35",
+    "previousRecordId": "DDC-WATCH-AMD-10Q-2026Q1-20270101-001128",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-AMD-10Q-2026Q1-20270102-001136.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "AMD-10Q-2026Q1",
+      "observedAt": "2027-01-02T08:01:26.017Z",
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000076/amd-20260328.htm",
+      "contentHash": "0xf450465b2c02093b05625e609db5a26c08cdfe8e43686c53f736d22715455f9f",
+      "previousContentHash": "0x52be1691e8f31e00579d437c86ab1f1831e7d76d43e146215449a8c44ddd7b35",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.sec.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0xf450465b2c02093b05625e609db5a26c08cdfe8e43686c53f736d22715455f9f"
+        }
+      ]
+    },
+    "verificationReportHash": "0x105261a5f1720f2b1ce8fef5d29466e2179a2d21550d657a6920646510ac4d7b",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001084",
+    "recorderTransactionHash": "0x9f37b45d62a2607e279c850ee760e34545181f0fac0a9a49278e25dde0389760",
+    "recorderBlockNumber": 142907872,
+    "onChainRecordNumber": 1084,
+    "publicTokenId": "DDT-2027-01-FIN-00012",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2027-01-02T08:01:32.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-INTEL-10Q-2026Q1-20270102-001137",
+    "sourceId": "INTEL-10Q-2026Q1",
+    "category": "Corporate",
+    "sourceName": "Intel Corporation / SEC",
+    "sourceDomain": "sec.gov",
+    "documentTitle": "Intel Form 10-Q — quarter ended March 28, 2026",
+    "requestedUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm",
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm",
+    "publicUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm",
+    "observedAt": "2027-01-02T08:01:26.060Z",
+    "contentLength": 1486380,
+    "contentType": "text/html",
+    "contentHash": "0x6146f8dd1e1ad440468e939a7fc893754fd0276ac4233501ec6c351bf07430b2",
+    "previousContentHash": "0x557676ee61432a12425a7f299dcf99511bca5e69a5416cd280ed38177480edfc",
+    "previousRecordId": "DDC-WATCH-INTEL-10Q-2026Q1-20270101-001129",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-INTEL-10Q-2026Q1-20270102-001137.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "INTEL-10Q-2026Q1",
+      "observedAt": "2027-01-02T08:01:26.060Z",
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/50863/000005086326000079/intc-20260328.htm",
+      "contentHash": "0x6146f8dd1e1ad440468e939a7fc893754fd0276ac4233501ec6c351bf07430b2",
+      "previousContentHash": "0x557676ee61432a12425a7f299dcf99511bca5e69a5416cd280ed38177480edfc",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.sec.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0x6146f8dd1e1ad440468e939a7fc893754fd0276ac4233501ec6c351bf07430b2"
+        }
+      ]
+    },
+    "verificationReportHash": "0xc9a53ead3a3b495e05fdae6fa17ee2a472b0792802e315f3552624930ab0d80a",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001085",
+    "recorderTransactionHash": "0xdcaf23de3b58a573207c99fb33686e39384d219c7788af8740c2572e3e12ef77",
+    "recorderBlockNumber": 142907875,
+    "onChainRecordNumber": 1085,
+    "publicTokenId": "DDT-2027-01-FIN-00013",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2027-01-02T08:01:33.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-AMAZON-10Q-2026Q1-20270102-001138",
+    "sourceId": "AMAZON-10Q-2026Q1",
+    "category": "Corporate",
+    "sourceName": "Amazon.com, Inc. / SEC",
+    "sourceDomain": "sec.gov",
+    "documentTitle": "Amazon Form 10-Q — quarter ended March 31, 2026",
+    "requestedUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+    "publicUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+    "observedAt": "2027-01-02T08:01:26.103Z",
+    "contentLength": 1241361,
+    "contentType": "text/html",
+    "contentHash": "0xc733fa20f52e4404463c5018418eb3444a0f1584f4d5706f0d7e1ac159ae47c1",
+    "previousContentHash": "0xaa6ea3f28eb580bce9dab997f3d5ee2a6745b49968ae6c4a6bb4eb485d659102",
+    "previousRecordId": "DDC-WATCH-AMAZON-10Q-2026Q1-20270101-001130",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-AMAZON-10Q-2026Q1-20270102-001138.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "AMAZON-10Q-2026Q1",
+      "observedAt": "2027-01-02T08:01:26.103Z",
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000014/amzn-20260331.htm",
+      "contentHash": "0xc733fa20f52e4404463c5018418eb3444a0f1584f4d5706f0d7e1ac159ae47c1",
+      "previousContentHash": "0xaa6ea3f28eb580bce9dab997f3d5ee2a6745b49968ae6c4a6bb4eb485d659102",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.sec.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0xc733fa20f52e4404463c5018418eb3444a0f1584f4d5706f0d7e1ac159ae47c1"
+        }
+      ]
+    },
+    "verificationReportHash": "0x8cfd2651f85f5904753d929def884312c13cca9074a07486cf16912e50caff91",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001086",
+    "recorderTransactionHash": "0xbd21ed991a1d1c6c5bcbcc3b6da0e26dc37637df5f571d2fd699275a436cca8b",
+    "recorderBlockNumber": 142907877,
+    "onChainRecordNumber": 1086,
+    "publicTokenId": "DDT-2027-01-FIN-00014",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2027-01-02T08:01:34.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-META-10Q-2026Q1-20270102-001139",
+    "sourceId": "META-10Q-2026Q1",
+    "category": "Corporate",
+    "sourceName": "Meta Platforms, Inc. / SEC",
+    "sourceDomain": "sec.gov",
+    "documentTitle": "Meta Form 10-Q — quarter ended March 31, 2026",
+    "requestedUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm",
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm",
+    "publicUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm",
+    "observedAt": "2027-01-02T08:01:26.147Z",
+    "contentLength": 1486023,
+    "contentType": "text/html",
+    "contentHash": "0x6c07bcab5ef1a6d587c79fe9f812772153bc42a2cdb3fc3b3b8536b65c6da3e7",
+    "previousContentHash": "0xb854591fa21219cabcdba716aadbe164070b7d962ffdfaec21a5b629bca66944",
+    "previousRecordId": "DDC-WATCH-META-10Q-2026Q1-20270101-001131",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-META-10Q-2026Q1-20270102-001139.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "META-10Q-2026Q1",
+      "observedAt": "2027-01-02T08:01:26.147Z",
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026028526/meta-20260331.htm",
+      "contentHash": "0x6c07bcab5ef1a6d587c79fe9f812772153bc42a2cdb3fc3b3b8536b65c6da3e7",
+      "previousContentHash": "0xb854591fa21219cabcdba716aadbe164070b7d962ffdfaec21a5b629bca66944",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.sec.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0x6c07bcab5ef1a6d587c79fe9f812772153bc42a2cdb3fc3b3b8536b65c6da3e7"
+        }
+      ]
+    },
+    "verificationReportHash": "0x7134721b30843f937aa0ef71a90b0f6b765b904e0487b7d49bb36d48d93c3788",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001087",
+    "recorderTransactionHash": "0x6953debf060d969576041a57ef6f91891ec82b26377f80c2e9a34c0c3529b54e",
+    "recorderBlockNumber": 142907880,
+    "onChainRecordNumber": 1087,
+    "publicTokenId": "DDT-2027-01-FIN-00015",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2027-01-02T08:01:36.000Z"
+  },
+  {
+    "recordId": "DDC-WATCH-MICRON-10Q-2026Q3-20270102-001140",
+    "sourceId": "MICRON-10Q-2026Q3",
+    "category": "Corporate",
+    "sourceName": "Micron Technology, Inc. / SEC",
+    "sourceDomain": "sec.gov",
+    "documentTitle": "Micron Form 10-Q — quarter ended May 28, 2026",
+    "requestedUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+    "finalUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+    "publicUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+    "observedAt": "2027-01-02T08:01:26.213Z",
+    "contentLength": 1531825,
+    "contentType": "text/html",
+    "contentHash": "0x8156103874ac23bdcdc84855f5f51fe1cc5095c4b3179bd81730c7ba925db5da",
+    "previousContentHash": "0xf7ba46f20a62fb73699164780d7bcfd2178bb7c17131f21e9eaa0f9cfeb56808",
+    "previousRecordId": "DDC-WATCH-MICRON-10Q-2026Q3-20270101-001132",
+    "changeDetected": true,
+    "snapshotFile": "DDC-WATCH-MICRON-10Q-2026Q3-20270102-001140.html",
+    "verificationPolicyVersion": "DDC-WATCH-VERIFY-1.0",
+    "verificationReport": {
+      "policyVersion": "DDC-WATCH-VERIFY-1.0",
+      "sourceId": "MICRON-10Q-2026Q3",
+      "observedAt": "2027-01-02T08:01:26.213Z",
+      "finalUrl": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+      "contentHash": "0x8156103874ac23bdcdc84855f5f51fe1cc5095c4b3179bd81730c7ba925db5da",
+      "previousContentHash": "0xf7ba46f20a62fb73699164780d7bcfd2178bb7c17131f21e9eaa0f9cfeb56808",
+      "changed": true,
+      "checks": [
+        {
+          "label": "Official source domain",
+          "status": "pass",
+          "result": "Verified: www.sec.gov"
+        },
+        {
+          "label": "HTTPS transport",
+          "status": "pass",
+          "result": "https:"
+        },
+        {
+          "label": "Source response",
+          "status": "pass",
+          "result": "HTTP 200"
+        },
+        {
+          "label": "Content hash",
+          "status": "pass",
+          "result": "0x8156103874ac23bdcdc84855f5f51fe1cc5095c4b3179bd81730c7ba925db5da"
+        }
+      ]
+    },
+    "verificationReportHash": "0x32163606f006d74654ffd0506d743119d17d88c746cd6803e036666bad8b8071",
+    "ddcTokenRegistrationStatus": "registered",
+    "ddcTokenRecordNumber": "DDT-00001088",
+    "recorderTransactionHash": "0x924896b0b0b5e0bc0e5b55bd8002e67351e8c0dadec4268aad12160c2318ce9f",
+    "recorderBlockNumber": 142907884,
+    "onChainRecordNumber": 1088,
+    "publicTokenId": "DDT-2027-01-FIN-00016",
+    "recorderAddress": "0x9AC7562Cea9D60864bAB9086F825Bb470a666087",
+    "registeredAt": "2027-01-02T08:01:37.000Z"
   }
 ]
